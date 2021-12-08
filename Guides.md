@@ -1,5 +1,3 @@
-# Guides
-
 The xtd guides provide an explanation on how to use the important features of the xtd Framework. 
 
 * Get started
@@ -15,7 +13,7 @@ The xtd guides provide an explanation on how to use the important features of th
   * [Overview](https://github.com/gammasoft71/xtd/blob/master/docs/guide_handle_and_raise_events.md)
   * [Raise and consume events](https://github.com/gammasoft71/xtd/blob/master/docs/guide_raise_and_consume_events.md)
   * [Observer Design Pattern](https://github.com/gammasoft71/xtd/blob/master/docs/guide_observer_design_pattern.md)
-
-# See also
-​
-* [Documentation](https://github.com/gammasoft71/xtd/blob/master/docs/https://github.com/gammasoft71/xtd/blob/master/docs/documentation.md)
+* Documentations
+  * [Reference Guide](https://codedocs.xyz/gammasoft71/xtd/index.html)
+  * [Design Guidelines](https://github.com/gammasoft71/xtd/blob/master/docs/design_guidelines.md)
+  * [Documentation](https://github.com/gammasoft71/xtd/blob/master/docs/https://github.com/gammasoft71/xtd/blob/master/docs/documentation.md)
