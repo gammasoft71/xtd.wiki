@@ -16,4 +16,4 @@ The xtd guides provide an explanation on how to use the important features of th
 * Documentations
   * [Reference Guide](https://codedocs.xyz/gammasoft71/xtd/index.html)
   * [Design Guidelines](https://github.com/gammasoft71/xtd/blob/master/docs/design_guidelines.md)
-  * [Documentation](https://github.com/gammasoft71/xtd/blob/master/docs/https://github.com/gammasoft71/xtd/blob/master/docs/documentation.md)
+  * [Documentation](https://github.com/gammasoft71/xtd/blob/master/docs/documentation.md)
