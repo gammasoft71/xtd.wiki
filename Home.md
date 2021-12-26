@@ -1,4 +1,4 @@
-| [Home](home) | [News](news.md) | [Gallery](gallery.md) | [Examples](examples.md) | [Downloads](downloads.md) | [Documentation](documentation.md) | [Sources](https://github.com/gammasoft71/xtd) | [Project](https://sourceforge.net/projects/xtdpro/) | [Gammasoft](gammasoft.md)  | [Contact](contact.md) | [Website](https://gammasoft71.wixsite.com/xtdpro) |
+| [Home](home) | [News](news) | [Gallery](gallery) | [Examples](examples) | [Downloads](downloads) | [Documentation](documentation) | [Sources](https://github.com/gammasoft71/xtd) | [Project](https://sourceforge.net/projects/xtdpro/) | [Gammasoft](gammasoft)  | [Contact](contact) | [Website](https://gammasoft71.wixsite.com/xtdpro) |
 
 [![xtd_background](https://github.com/gammasoft71/xtd/blob/master/docs/pictures/xtd_background.png)](https://gammasoft71.wixsite.com/xtdpro)
 
