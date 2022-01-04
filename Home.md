@@ -1,22 +1,22 @@
-| [Home]((https://github.com/gammasoft71/xtd/blob/master/docs/home.md) | [News]((https://github.com/gammasoft71/xtd/blob/master/docs/news.md) | [Gallery]((https://github.com/gammasoft71/xtd/blob/master/docs/gallery.md) | [Examples]((https://github.com/gammasoft71/xtd/blob/master/docs/examples.md) | [Downloads]((https://github.com/gammasoft71/xtd/blob/master/docs/downloads.md) | [Documentation]((https://github.com/gammasoft71/xtd/blob/master/docs/documentation.md) | [Sources](https://github.com/gammasoft71/xtd) | [Project](https://sourceforge.net/projects/xtdpro/) | [Gammasoft]((https://github.com/gammasoft71/xtd/blob/master/docs/gammasoft.md)  | [Contact](contact.md) | [Website](https://gammasoft71.wixsite.com/xtdpro) |
+| [Home](https://github.com/gammasoft71/xtd/blob/master/docs/home.md) | [News](https://github.com/gammasoft71/xtd/blob/master/docs/news.md) | [Gallery](https://github.com/gammasoft71/xtd/blob/master/docs/gallery.md) | [Examples](https://github.com/gammasoft71/xtd/blob/master/docs/examples.md) | [Downloads](https://github.com/gammasoft71/xtd/blob/master/docs/downloads.md) | [Documentation](https://github.com/gammasoft71/xtd/blob/master/docs/documentation.md) | [Sources](https://github.com/gammasoft71/xtd) | [Project](https://sourceforge.net/projects/xtdpro/) | [Gammasoft](https://github.com/gammasoft71/xtd/blob/master/docs/gammasoft.md)  | [Contact](contact.md) | [Website](https://gammasoft71.wixsite.com/xtdpro) |
 
-[![xtd_background]((https://github.com/gammasoft71/xtd/blob/master/docs/pictures/xtd_background.png)](https://gammasoft71.wixsite.com/xtdpro)
+[![xtd_background](https://github.com/gammasoft71/xtd/blob/master/docs/pictures/xtd_background.png)](https://gammasoft71.wixsite.com/xtdpro)
 
-(*) See [portability]((https://github.com/gammasoft71/xtd/blob/master/docs/portability.md#the-xtd-libraries-portability-list) for more information.
+(*) See [portability](https://github.com/gammasoft71/xtd/blob/master/docs/portability.md#the-xtd-libraries-portability-list) for more information.
 
 # Latest news
 
-* [Release xtd 0.1.0 (beta) - October 10, 2021]((https://github.com/gammasoft71/xtd/blob/master/docs/news.md#release-xtd-010-beta-october-10-2021) 
+* [Release xtd 0.1.0 (beta) - October 10, 2021](https://github.com/gammasoft71/xtd/blob/master/docs/news.md#release-xtd-010-beta-october-10-2021) 
 
 # xtd is ...
 
 * a collection of native C++ classes libraries, to complete std;
 * API close to the .net API with a modern C++ approach and full integration with the std standard;
 * written in efficient, modern C++17/20 with [RAII](https://en.wikipedia.org/wiki/Resource_acquisition_is_initialization) programming idiom;
-* and [highly portable]((https://github.com/gammasoft71/xtd/blob/master/docs/portability.md#the-xtd-libraries-portability-list) and available on [many different platforms]((https://github.com/gammasoft71/xtd/blob/master/docs/portability.md#operating-system-supported);
+* and [highly portable](https://github.com/gammasoft71/xtd/blob/master/docs/portability.md#the-xtd-libraries-portability-list) and available on [many different platforms](https://github.com/gammasoft71/xtd/blob/master/docs/portability.md#operating-system-supported);
 
 
-[![architecture_logo]((https://github.com/gammasoft71/xtd/blob/master/docs/pictures/block_diagram_onion.png)]((https://github.com/gammasoft71/xtd/blob/master/docs/hierarchy.md)
+[![architecture_logo](https://github.com/gammasoft71/xtd/blob/master/docs/pictures/block_diagram_onion.png)](https://github.com/gammasoft71/xtd/blob/master/docs/hierarchy.md)
 
 # ... composed of several libraries
 
@@ -27,7 +27,7 @@ These libraries are grouped by theme :
 - **forms** : The *xtd.forms* library contains classes for creating Windows-based applications that take full advantage of the rich user interface features available in the Microsoft Windows, Apple macOS and linux base operating system.
 - **tunit** : The *xtd.tunit* library is a unit-testing framework for modern C++17/20. Initially ported from [Microsoft.VisualStudio.TestTools.Cpp](https://docs.microsoft.com/en-us/visualstudio/test/microsoft-visualstudio-testtools-cppunittestframework-api-reference).
 
-See [xtd libraries hierarchy]((https://github.com/gammasoft71/xtd/blob/master/docs/hierarchy.md).
+See [xtd libraries hierarchy](https://github.com/gammasoft71/xtd/blob/master/docs/hierarchy.md).
 
 # Objectives and Mission
 
@@ -45,9 +45,9 @@ See [xtd libraries hierarchy]((https://github.com/gammasoft71/xtd/blob/master/do
 
 # Getting Started
 
-* [Installation]((https://github.com/gammasoft71/xtd/blob/master/docs/downloads.md) provides download and install documentation.
-* [Guides]((https://github.com/gammasoft71/xtd/blob/master/docs/guides.md) provides xtd guides and tutorials.
-* [Examples]((https://github.com/gammasoft71/xtd/blob/master/examples/README.md) provides some examples.
+* [Installation](https://github.com/gammasoft71/xtd/blob/master/docs/downloads.md) provides download and install documentation.
+* [Guides](https://github.com/gammasoft71/xtd/blob/master/docs/guides.md) provides xtd guides and tutorials.
+* [Examples](https://github.com/gammasoft71/xtd/blob/master/examples/README.md) provides some examples.
 
 ______________________________________________________________________________________________
 
