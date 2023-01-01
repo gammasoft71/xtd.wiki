@@ -6,6 +6,7 @@
 
 # Latest news
 
+* [xtd.tunit is compatible with Test Explorer window of Visual Studio 2019 or later - November 18, 2022](https://gammasoft71.wixsite.com/xtdpro/news) 
 * [Release xtd 0.1.0 (beta) - October 10, 2021](https://github.com/gammasoft71/xtd/blob/master/docs/news.md#release-xtd-010-beta-october-10-2021) 
 
 # xtd is ...
