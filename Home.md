@@ -51,4 +51,4 @@ See [xtd libraries hierarchy](https://github.com/gammasoft71/xtd/blob/master/doc
 
 ______________________________________________________________________________________________
 
-© 2022 Gammasoft.
+© 2023 Gammasoft.
