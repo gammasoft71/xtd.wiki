@@ -1,23 +1,24 @@
-| [Home](https://github.com/gammasoft71/xtd/blob/master/docs/home.md) | [News](https://github.com/gammasoft71/xtd/blob/master/docs/news.md) | [Gallery](https://github.com/gammasoft71/xtd/blob/master/docs/gallery.md) | [Examples](https://github.com/gammasoft71/xtd/blob/master/docs/examples.md) | [Downloads](https://github.com/gammasoft71/xtd/blob/master/docs/downloads.md) | [Documentation](https://github.com/gammasoft71/xtd/blob/master/docs/documentation.md) | [Support](https://github.com/gammasoft71/xtd/blob/master/docs/support.md) | [Sources](https://github.com/gammasoft71/xtd) | [Project](https://sourceforge.net/projects/xtdpro/) | [Gammasoft](https://github.com/gammasoft71/xtd/blob/master/docs/gammasoft.md) | [Website](https://gammasoft71.wixsite.com/xtdpro) |
+| [Home](https://github.com/gammasoft71/xtd/wiki) | [News](https://gammasoft71.github.io/xtd/docs/news) | [Gallery](https://gammasoft71.github.io/xtd/docs/gallery) | [Examples](https://gammasoft71.github.io/xtd/docs/examples) | [Downloads](https://gammasoft71.github.io/xtd/docs/downloads) | [Documentation](https://gammasoft71.github.io/xtd/docs/documentation) | [Support](https://gammasoft71.github.io/xtd/docs/Support) | [Sources](https://github.com/gammasoft71/xtd) | [Project](https://sourceforge.net/projects/xtdpro/) | [Gammasoft](https://github.com/gammasoft71/xtd/blob/master/docs/gammasoft.md) | [Website](https://gammasoft71.github.io/xtd/) |
 
 [![xtd_background](https://github.com/gammasoft71/xtd/blob/master/docs/pictures/xtd_background.png)](https://gammasoft71.wixsite.com/xtdpro)
 
-(*) See [portability](https://github.com/gammasoft71/xtd/blob/master/docs/portability.md#the-xtd-libraries-portability-list) for more information.
+(*) See [portability](https://gammasoft71.github.io/xtd/docs/documentation/portability#the-xtd-libraries-portability-list) for more information.
 
 # Latest news
 
-* [xtd.tunit is compatible with Test Explorer window of Visual Studio 2019 or later - November 18, 2022](https://gammasoft71.wixsite.com/xtdpro/news) 
-* [Release xtd 0.1.0 (beta) - October 10, 2021](https://github.com/gammasoft71/xtd/blob/master/docs/news.md#release-xtd-010-beta-october-10-2021) 
+* [[The new xtd website is online - February 9, 2023](https://gammasoft71.github.io/xtd/docs/news#the-new-xtd-website-is-online-february-9-2023)](https://gammasoft71.github.io/xtd/docs/news#the-new-xtd-website-is-online-february-9-2023) 
+* [xtd.tunit is compatible with Test Explorer window of Visual Studio 2019 or later - November 18, 2022](https://gammasoft71.github.io/xtd/docs/news#xtdtunit-is-compatible-with-test-explorer-window-of-visual-studio-2019-or-later-november-18-2022) 
+* [Release xtd 0.1.0 (beta) - October 10, 2021](https://gammasoft71.github.io/xtd/docs/news#release-xtd-010-beta-october-10-2021) 
 
 # xtd is ...
 
 * a collection of native C++ classes libraries, to complete std;
 * API close to the .net API with a modern C++ approach and full integration with the std standard;
 * written in efficient, modern C++17/20 with [RAII](https://en.wikipedia.org/wiki/Resource_acquisition_is_initialization) programming idiom;
-* and [highly portable](https://github.com/gammasoft71/xtd/blob/master/docs/portability.md#the-xtd-libraries-portability-list) and available on [many different platforms](https://github.com/gammasoft71/xtd/blob/master/docs/portability.md#operating-system-supported);
+* and [highly portable](https://gammasoft71.github.io/xtd/docs/documentation/portability#the-xtd-libraries-portability-list) and available on [many different platforms](https://gammasoft71.github.io/xtd/docs/documentation/portability#operating-system-supported);
 
 
-[![architecture_logo](https://github.com/gammasoft71/xtd/blob/master/docs/pictures/block_diagram_onion.png)](https://github.com/gammasoft71/xtd/blob/master/docs/hierarchy.md)
+[![architecture_logo](https://github.com/gammasoft71/xtd/blob/master/docs/pictures/block_diagram_onion.png)](https://gammasoft71.github.io/xtd/docs/documentation/Guides/Overview/Libraries/hierarchy)
 
 # ... composed of several libraries
 
@@ -28,7 +29,7 @@ These libraries are grouped by theme :
 - **forms** : The *xtd.forms* library contains classes for creating Windows-based applications that take full advantage of the rich user interface features available in the Microsoft Windows, Apple macOS and linux base operating system.
 - **tunit** : The *xtd.tunit* library is a unit-testing framework for modern C++17/20. Initially ported from [Microsoft.VisualStudio.TestTools.Cpp](https://docs.microsoft.com/en-us/visualstudio/test/microsoft-visualstudio-testtools-cppunittestframework-api-reference).
 
-See [xtd libraries hierarchy](https://github.com/gammasoft71/xtd/blob/master/docs/hierarchy.md).
+See [xtd libraries hierarchy](https://gammasoft71.github.io/xtd/docs/documentation/Guides/Overview/Libraries/hierarchy).
 
 # Objectives and Mission
 
@@ -46,8 +47,8 @@ See [xtd libraries hierarchy](https://github.com/gammasoft71/xtd/blob/master/doc
 
 # Getting Started
 
-* [Installation](https://github.com/gammasoft71/xtd/blob/master/docs/downloads.md) provides download and install documentation.
-* [Guides](https://github.com/gammasoft71/xtd/blob/master/docs/guides.md) provides xtd guides and tutorials.
+* [Installation](https://gammasoft71.github.io/xtd/docs/downloads) provides download and install documentation.
+* [Guides](https://gammasoft71.github.io/xtd/docs/documentation/Guides) provides xtd guides and tutorials.
 * [Examples](https://github.com/gammasoft71/xtd/blob/master/examples/README.md) provides some examples.
 
 ______________________________________________________________________________________________
