@@ -66,7 +66,3 @@ See [xtd libraries hierarchy](https://gammasoft71.github.io/xtd/docs/documentati
 * [Installation](https://gammasoft71.github.io/xtd/docs/downloads) provides download and install documentation.
 * [Guides](https://gammasoft71.github.io/xtd/docs/documentation/Guides) provides xtd guides and tutorials.
 * [Examples](https://github.com/gammasoft71/xtd/blob/master/examples/README.md) provides some examples.
-
-______________________________________________________________________________________________
-
-© 2023 Gammasoft.
