@@ -10,19 +10,22 @@
 * [xtd.tunit is compatible with Test Explorer window of Visual Studio 2019 or later - November 18, 2022](https://gammasoft71.github.io/xtd/docs/news#xtdtunit-is-compatible-with-test-explorer-window-of-visual-studio-2019-or-later-november-18-2022) 
 * [Release xtd 0.1.0 (beta) - October 10, 2021](https://gammasoft71.github.io/xtd/docs/news#release-xtd-010-beta-october-10-2021) 
 
-# xtd is ...
+# Features
 
+* Free and open-source ([MIT License](https://gammasoft71.github.io/xtd/docs/documentation/license)). A collection of native C++ classes libraries, to complete std.
+* API close to the .net API with modern C++ approach and full integration with the std standard.
+* xtd is designed to manage GUI controls and dialogs in pure [native mode](https://github.com/gammasoft71/xtd/wiki/Home/_edit) or with [CSS styles](https://github.com/gammasoft71/xtd/wiki/Home/_edit).
+* Written in efficient, modern c++17/20 with [RAII](https://en.wikipedia.org/wiki/Resource_acquisition_is_initialization) programming idiom.
+* And [highly portable](https://github.com/gammasoft71/xtd/wiki/Home/_edit) and available on [many different platforms](https://github.com/gammasoft71/xtd/wiki/Home/_edit).
 * a collection of native C++ classes libraries, to complete std;
-* API close to the .net API with a modern C++ approach and full integration with the std standard;
-* written in efficient, modern C++17/20 with [RAII](https://en.wikipedia.org/wiki/Resource_acquisition_is_initialization) programming idiom;
-* and [highly portable](https://gammasoft71.github.io/xtd/docs/documentation/portability#the-xtd-libraries-portability-list) and available on [many different platforms](https://gammasoft71.github.io/xtd/docs/documentation/portability#operating-system-supported);
 
+# xtd libraries architecture
 
 [![architecture_logo](https://github.com/gammasoft71/xtd/blob/master/docs/pictures/block_diagram_onion.png)](https://gammasoft71.github.io/xtd/docs/documentation/Guides/Overview/Libraries/hierarchy)
 
-# ... composed of several libraries
+xtd is composed of several libraries
 
-These libraries are grouped by theme :
+### xtd.core
 
 [![core](https://github.com/gammasoft71/xtd/blob/master/docs/pictures/xtd.core.png)](https://gammasoft71.github.io/xtd/reference_guides/latest/group__xtd__core.html)
 The [xtd.core](https://gammasoft71.github.io/xtd/reference_guides/latest/group__xtd__core.html) library is modern C++17/20 libraries of classes, interfaces, and value types that provide access to system functionality. It is the foundation on which c++ applications, components, and controls are built.
