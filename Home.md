@@ -49,17 +49,16 @@ See [xtd libraries hierarchy](https://gammasoft71.github.io/xtd/docs/documentati
 
 # Objectives and Mission
 
-* xtd is a powerful, yet easy to use platform to build your applications upon
-* xtd allows you to build highly portable applications (write once – compile and run anywhere)
-* xtd is modular and scalable from embedded applications
-* xtd provides consistent, comprehensive and comprehensible programming interfaces
-* xtd favors simplicity over complexity ("as simple as possible, but not simpler")
-* xtd aims for consistency in design, coding style and documentation
-* xtd emphasizes source code quality, in terms of readability, comprehensiveness, consistency, style and testability
+* xtd is a powerful, yet easy to use platform to build your applications upon.
+* xtd is modular and scalable from embedded applications.
+* xtd provides consistent, comprehensive and comprehensible programming interfaces.
+* xtd favors simplicity over complexity ("as simple as possible, but not simpler").
+* xtd aims for consistency in [design](https://github.com/gammasoft71/xtd/wiki/Home/_edit), [coding style](https://github.com/gammasoft71/xtd/wiki/Home/_edit) and [documentation](https://github.com/gammasoft71/xtd/wiki/Home/_edit).
+* xtd emphasizes source code quality, in terms of readability, comprehensiveness, consistency, style and testability.
 * xtd aims to make C++ programming fun again Guiding Principles
-* Strong focus on code quality, style, consistency and code readability –all code must satisfy our coding style guide
-* Strong focus on tests (automated unit tests with high coverage)
-* Build on top of solid foundations – use existing proven C, C++ or Objective-C libraries (e.g. Win32 APi, Gtk4, AppKit,...) where it makes sense
+* Strong focus on code quality, style, consistency and code readability – all code must satisfy our [coding style guide](https://github.com/gammasoft71/xtd/wiki/Home/_edit).
+* Strong focus on tests (automated [unit tests](https://github.com/gammasoft71/xtd/wiki/Home/_edit) with high coverage).
+* Build on top of solid foundations – use existing proven C, C++ or Objective-C libraries (e.g. Win32 APi, Gtk4, AppKit,...) where it makes sense.
 
 # Getting Started
 
