@@ -14,9 +14,9 @@
 
 * Free and open-source ([MIT License](https://gammasoft71.github.io/xtd/docs/documentation/license)). A collection of native C++ classes libraries, to complete std.
 * API close to the .net API with modern C++ approach and full integration with the std standard.
-* xtd is designed to manage GUI controls and dialogs in pure [native mode](https://github.com/gammasoft71/xtd/wiki/Home/_edit) or with [CSS styles](https://github.com/gammasoft71/xtd/wiki/Home/_edit).
+* xtd is designed to manage GUI controls and dialogs in pure [native mode](https://gammasoft71.github.io/xtd/docs/documentation/Guides/xtd.forms/Overview/control_appearance) or with [CSS styles](https://gammasoft71.github.io/xtd/docs/documentation/Guides/xtd.forms/Style%20sheets/style_sheets_overview).
 * Written in efficient, modern c++17/20 with [RAII](https://en.wikipedia.org/wiki/Resource_acquisition_is_initialization) programming idiom.
-* And [highly portable](https://github.com/gammasoft71/xtd/wiki/Home/_edit) and available on [many different platforms](https://github.com/gammasoft71/xtd/wiki/Home/_edit).
+* And [highly portable](https://gammasoft71.github.io/xtd/docs/documentation/portability) and available on [many different platforms](https://gammasoft71.github.io/xtd/docs/documentation/portability).
 * a collection of native C++ classes libraries, to complete std;
 
 # xtd libraries architecture
@@ -53,11 +53,11 @@ See [xtd libraries hierarchy](https://gammasoft71.github.io/xtd/docs/documentati
 * xtd is modular and scalable from embedded applications.
 * xtd provides consistent, comprehensive and comprehensible programming interfaces.
 * xtd favors simplicity over complexity ("as simple as possible, but not simpler").
-* xtd aims for consistency in [design](https://github.com/gammasoft71/xtd/wiki/Home/_edit), [coding style](https://github.com/gammasoft71/xtd/wiki/Home/_edit) and [documentation](https://github.com/gammasoft71/xtd/wiki/Home/_edit).
+* xtd aims for consistency in [design](https://gammasoft71.github.io/xtd/docs/documentation), [coding style](https://gammasoft71.github.io/xtd/docs/documentation/Design%20Guidelines/coding_conventions_guidelines) and [documentation](https://gammasoft71.github.io/xtd/reference_guides/latest/index.html).
 * xtd emphasizes source code quality, in terms of readability, comprehensiveness, consistency, style and testability.
 * xtd aims to make C++ programming fun again Guiding Principles
-* Strong focus on code quality, style, consistency and code readability – all code must satisfy our [coding style guide](https://github.com/gammasoft71/xtd/wiki/Home/_edit).
-* Strong focus on tests (automated [unit tests](https://github.com/gammasoft71/xtd/wiki/Home/_edit) with high coverage).
+* Strong focus on code quality, style, consistency and code readability – all code must satisfy our [coding style guide](https://gammasoft71.github.io/xtd/docs/documentation/Design%20Guidelines).
+* Strong focus on tests (automated [unit tests](https://github.com/gammasoft71/xtd/tree/master/tests) with high coverage).
 * Build on top of solid foundations – use existing proven C, C++ or Objective-C libraries (e.g. Win32 APi, Gtk4, AppKit,...) where it makes sense.
 
 # Getting Started
