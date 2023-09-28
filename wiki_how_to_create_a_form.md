@@ -20,8 +20,7 @@ auto main()->int {
 }
 ```
 
-
-# form inheritance
+# Inheritance from the form
 
 Instantiate a form and simple call it with the [form](https://gammasoft71.github.io/xtd/reference_guides/latest/classxtd_1_1forms_1_1form.html#a2c17d15f2b2a24ce884f94ad09ff067e) constructor.
 
