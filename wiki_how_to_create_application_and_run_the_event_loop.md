@@ -40,6 +40,23 @@ auto main()->int {
 }
 ```
 
+## Create application with application_context and a main form
+
+```c++
+#include <xtd/forms/application>
+
+using namespace xtd::forms;
+
+auto main()->int {
+  auto form1 = form {};
+  form1.text("My first application");
+  
+  auto context = application_context {form1};
+  
+  application::run(context);
+}
+```
+
 # See
 
 * [xtd wiki](wiki)
