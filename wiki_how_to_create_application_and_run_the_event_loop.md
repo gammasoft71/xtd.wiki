@@ -42,6 +42,10 @@ auto main()->int {
 
 ## Create application with application_context and a main form
 
+Create a form and an application_context. Use the application_context as parameter of the application run method.
+
+The application_context is used to modify the main form at any time. In fact, the main_form property is used to modify the main form or simply not to designate one.
+
 ```c++
 #include <xtd/forms/application>
 
