@@ -8,7 +8,7 @@ There are several ways of for drawing something on control.
 
 # paint event
 
-Add event handler to the [paint](https://gammasoft71.github.io/xtd/reference_guides/latest/classxtd_1_1forms_1_1control.html#a9807bd96bb4688bf38e796a165c734c1) event. This is the most frequent case, as it can be used with or without overloading the form class.
+Add event handler to the [paint](https://gammasoft71.github.io/xtd/reference_guides/latest/classxtd_1_1forms_1_1control.html#a9807bd96bb4688bf38e796a165c734c1) event. This is the most frequent case, as it can be used with or without inherit the form class.
 
 ```c++
 #include <xtd/forms/application>
@@ -30,7 +30,7 @@ auto main()->int {
 
 # on_paint method
 
-Overload the [on_paint](https://gammasoft71.github.io/xtd/reference_guides/latest/classxtd_1_1forms_1_1control.html#a6ce7a31032401e0b2f306e3b8373d367) method. This case can only be used by overloading the form class.
+Overload the [on_paint](https://gammasoft71.github.io/xtd/reference_guides/latest/classxtd_1_1forms_1_1control.html#a6ce7a31032401e0b2f306e3b8373d367) method. This case can only be used by inherit the form class.
 
 ```c++
 #include <xtd/forms/application>
@@ -55,7 +55,7 @@ auto main()->int {
 
 # wnd_proc method
 
-Overload the [wnd_proc](https://gammasoft71.github.io/xtd/reference_guides/latest/classxtd_1_1forms_1_1control.html#ac75d78bfc73154decabddc734cd28096) method. This case can only be used by overloading the form class.
+Overload the [wnd_proc](https://gammasoft71.github.io/xtd/reference_guides/latest/classxtd_1_1forms_1_1control.html#ac75d78bfc73154decabddc734cd28096) method. This case can only be used by inherit the form class.
 
 ```c++
 #include <xtd/forms/application>
