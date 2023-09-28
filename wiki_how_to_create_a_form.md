@@ -6,7 +6,7 @@ There are some ways for creating form.
 
 # form instantiation
 
-Create a form with simply invoking the [form](https://gammasoft71.github.io/xtd/reference_guides/latest/classxtd_1_1forms_1_1form.html#a2c17d15f2b2a24ce884f94ad09ff067e) constructor.
+Create a [form](https://gammasoft71.github.io/xtd/reference_guides/latest/classxtd_1_1forms_1_1form.html) with simply invoking the [form](https://gammasoft71.github.io/xtd/reference_guides/latest/classxtd_1_1forms_1_1form.html#a2c17d15f2b2a24ce884f94ad09ff067e) constructor.
 
 ```c++
 #include <xtd/forms/application>
@@ -22,7 +22,7 @@ auto main()->int {
 
 # Inheritance from the form
 
-Instantiate a form and simple call it with the [form](https://gammasoft71.github.io/xtd/reference_guides/latest/classxtd_1_1forms_1_1form.html#a2c17d15f2b2a24ce884f94ad09ff067e) constructor.
+Instantiate a [form](https://gammasoft71.github.io/xtd/reference_guides/latest/classxtd_1_1forms_1_1form.html) and simple call it with the [form](https://gammasoft71.github.io/xtd/reference_guides/latest/classxtd_1_1forms_1_1form.html#a2c17d15f2b2a24ce884f94ad09ff067e) constructor.
 
 ```c++
 #include <xtd/forms/application>
@@ -58,7 +58,7 @@ auto main()->int {
 
 # Remarks
 
-This applies to all xtd framework controls. 
+This applies to all xtd framework [controls](https://gammasoft71.github.io/xtd/reference_guides/latest/group__controls.html). 
  
 # See
 
