@@ -2,6 +2,9 @@
 
 # xtd wiki
 
+## xtd.core
+
+## xtd.drawing
 
 ## xtd.forms
 
