@@ -6,16 +6,24 @@
 
 There are some ways for creating form.
 
-# form
+# form instanciatton
 
 Create a form with simply invoking the constructor.
 
 ```c++
+#include <xtd/forms/application>
 
+using namespace xtd::forms;
+
+auto main()->int {
+  auto form1 = form {};
+  form1.text("My first form");
+  application::run(form1);
+}
 ```
 
 
-# Form inheritance
+# form inheritance
 
 ```c++
 #include <xtd/forms/application>
@@ -28,8 +36,7 @@ public:
     text("My first form");
   }
 };
-
-int main() {
+auto main()->int {
   application::run(form_main {});
 }
 ```
