@@ -42,9 +42,9 @@ auto main()->int {
 
 ## Create application with application_context and a main form
 
-Create a form and an application_context. Use the application_context as parameter of the application run method.
+Create a [form](https://gammasoft71.github.io/xtd/reference_guides/latest/classxtd_1_1forms_1_1form.html) and an [application_context](https://gammasoft71.github.io/xtd/reference_guides/latest/classxtd_1_1forms_1_1application__context.html). Use the [application_context](https://gammasoft71.github.io/xtd/reference_guides/latest/classxtd_1_1forms_1_1application__context.html) as parameter of the application [run](https://gammasoft71.github.io/xtd/reference_guides/latest/classxtd_1_1forms_1_1application.html#ab79aa8eba69cde497bae6657cb11eab8) method.
 
-The application_context is used to modify the main form at any time. In fact, the main_form property is used to modify the main form or simply not to designate one.
+The [application_context](https://gammasoft71.github.io/xtd/reference_guides/latest/classxtd_1_1forms_1_1application__context.html) is used to modify the main form at any time. In fact, the [main_form](https://gammasoft71.github.io/xtd/reference_guides/latest/classxtd_1_1forms_1_1application__context.html#a0c2eeef4bb20a6c077a925896a9024e4) property is used to modify the main form or simply not to designate one.
 
 ```c++
 #include <xtd/forms/application>
