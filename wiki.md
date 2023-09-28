@@ -6,8 +6,8 @@
 
 ### Form and dialog
 
-* [How to create a form](wiki_how_to_create_a_form)
+* [How to create a form ?](wiki_how_to_create_a_form)
 
 ### Graphics and paint
 
-* [How to draw something on control.](wiki_how_to_draw_something_on_control)
+* [How to draw something on control ?](wiki_how_to_draw_something_on_control)
