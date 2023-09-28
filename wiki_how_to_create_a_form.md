@@ -6,7 +6,7 @@
 
 There are some ways for creating form.
 
-# form instanciation
+# form instantiation
 
 Create a form with simply invoking the constructor.
 
@@ -40,6 +40,21 @@ public:
 };
 auto main()->int {
   application::run(form_main {});
+}
+```
+
+# Use create method
+
+Call one of create static methods.
+
+```c++
+#include <xtd/forms/application>
+
+using namespace xtd::forms;
+
+auto main()->int {
+  auto form1 = form::create("My first form");
+  application::run(form1);
 }
 ```
  
