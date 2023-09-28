@@ -26,6 +26,20 @@ auto main()->int {
 
 ## Create application with a main form
 
+Simply create a [form](https://gammasoft71.github.io/xtd/reference_guides/latest/classxtd_1_1forms_1_1form.html) and pass it as a parameter to the [run](https://gammasoft71.github.io/xtd/reference_guides/latest/classxtd_1_1forms_1_1application.html#ad9f33fc4a9bfe8735d80ebabdeb7f3f2) method.
+
+```c++
+#include <xtd/forms/application>
+
+using namespace xtd::forms;
+
+auto main()->int {
+  auto form1 = form {};
+  form1.text("My first application");
+  application::run(form1);
+}
+```
+
 # See
 
 * [xtd wiki](wiki)
