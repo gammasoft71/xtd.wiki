@@ -7,7 +7,7 @@
 
 ### Application
 
-* [How to create and run the event loop ?](wiki_how_to_create_and_run_the_event_loop)
+* [How to create and run the event loop ?](wiki_how_to_create_application_and_run_the_event_loop)
 
 ### Form and dialog
 
