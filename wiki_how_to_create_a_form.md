@@ -6,7 +6,7 @@
 
 There are some ways for creating form.
 
-# form instanciatton
+# form instanciation
 
 Create a form with simply invoking the constructor.
 
@@ -24,6 +24,8 @@ auto main()->int {
 
 
 # form inheritance
+
+Instantiate a form and simple call it with the constructor.
 
 ```c++
 #include <xtd/forms/application>
