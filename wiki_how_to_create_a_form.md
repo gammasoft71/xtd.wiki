@@ -55,6 +55,10 @@ auto main()->int {
   application::run(form1);
 }
 ```
+
+# Remarks
+
+This applies to all xtd framework controls. 
  
 # See
 
