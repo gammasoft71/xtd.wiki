@@ -1,14 +1,12 @@
 | [Home](https://github.com/gammasoft71/xtd/wiki) | [News](https://gammasoft71.github.io/xtd/docs/news) | [Gallery](https://gammasoft71.github.io/xtd/docs/gallery) | [Examples](https://gammasoft71.github.io/xtd/docs/examples) | [Downloads](https://gammasoft71.github.io/xtd/docs/downloads) | [Documentation](https://gammasoft71.github.io/xtd/docs/documentation) | [Wiki](wiki) | [Support](https://gammasoft71.github.io/xtd/docs/Support) | [Sources](https://github.com/gammasoft71/xtd) | [Project](https://sourceforge.net/projects/xtdpro/) | [Gammasoft](https://github.com/gammasoft71/xtd/blob/master/docs/gammasoft.md) | [Website](https://gammasoft71.github.io/xtd/) |
 
-
-
 # How to create a form ?
 
 There are some ways for creating form.
 
 # form instantiation
 
-Create a form with simply invoking the constructor.
+Create a form with simply invoking the [form](https://gammasoft71.github.io/xtd/reference_guides/latest/classxtd_1_1forms_1_1form.html#a2c17d15f2b2a24ce884f94ad09ff067e) constructor.
 
 ```c++
 #include <xtd/forms/application>
@@ -25,7 +23,7 @@ auto main()->int {
 
 # form inheritance
 
-Instantiate a form and simple call it with the constructor.
+Instantiate a form and simple call it with the [form](https://gammasoft71.github.io/xtd/reference_guides/latest/classxtd_1_1forms_1_1form.html#a2c17d15f2b2a24ce884f94ad09ff067e) constructor.
 
 ```c++
 #include <xtd/forms/application>
@@ -38,6 +36,7 @@ public:
     text("My first form");
   }
 };
+
 auto main()->int {
   application::run(form_main {});
 }
@@ -45,7 +44,7 @@ auto main()->int {
 
 # Use create method
 
-Call one of create static methods.
+Call one of [create](https://gammasoft71.github.io/xtd/reference_guides/latest/classxtd_1_1forms_1_1form.html#ae87b5364173b5ac67b6453482a5864a0) static methods.
 
 ```c++
 #include <xtd/forms/application>
