@@ -4,4 +4,36 @@
 
 # How to create a form ?
 
+There are some ways for creating form.
+
+# form
+
+Create a form with simply invoking the constructor.
+
+```c++
+
+```
+
+
+# Form inheritance
+
+```c++
+#include <xtd/forms/application>
+
+using namespace xtd::forms;
+
+class form_main : public form {
+public:
+  form_main() {
+    text("My first form");
+  }
+};
+
+int main() {
+  application::run(form_main {});
+}
+```
  
+# See
+
+* [xtd Wiki](wiki)
