@@ -140,3 +140,7 @@ Choose your preferred method.
 # Remarks
 
 If you simply wish to change the control's background color (usually achieved by WM_ERASEBKGND), you can use the [background_color](https://gammasoft71.github.io/xtd/reference_guides/latest/classxtd_1_1forms_1_1control.html#ac4a13882c6b72f02d794871667cee61d) method.
+
+# See
+
+* [xtd Wiki](wiki)
