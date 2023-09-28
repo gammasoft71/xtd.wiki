@@ -18,7 +18,7 @@ using namespace xtd;
 using namespace xtd::drawing;
 using namespace xtd::windows::forms;
 
-int main() {
+auto main()->int {
   auto form1 = form {};
   form1.paint += [&](object& sender, paint_event_args& e) {
     e.graphics().fill_ellipse(brushes::dodger_blue(), e.clip_rectangle());
@@ -48,7 +48,7 @@ protected:
   }
 };
 
-int main() {
+auto main()->int {
   application::run(form_main {});
 }
 ```
@@ -76,7 +76,7 @@ protected:
   }
 };
 
-int main() {
+auto main()->int {
   application::run(form_main {});
 }
 ```
@@ -100,7 +100,7 @@ auto background_image(const drawing::size& size)->image {
   return background_image;
 }
 
-int main() {
+auto main()->int {
   auto form1 = form {};
   form1.background_image(background_image({1000, 1000}));
   form1.background_image_layout(xtd::forms::image_layout::stretch);
@@ -118,7 +118,7 @@ Specify your own style with the [style_sheet](https://gammasoft71.github.io/xtd/
 using namespace xtd;
 using namespace xtd::windows::forms;
 
-int main() {
+auto main()->int {
   auto form1 = form {};
   form1.style_sheet(
     "form {"
