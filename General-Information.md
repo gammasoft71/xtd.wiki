@@ -2,6 +2,10 @@
 
 Contains wiki for general information.
 
+* [What is xtd anyway ?]()
+* [How to install xtd ?]()
+* [What is the xtd's license ?]()
+
 # See
 
 * [Wiki](Home)
