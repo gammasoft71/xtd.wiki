@@ -57,4 +57,7 @@ private:
   button button_ok;
 };
 
+auto main()->int {
+
+}
 ```
