@@ -66,7 +66,6 @@ auto main()->int {
     if (dialog.show_dialog(*this) == forms::dialog_result::ok) {
       // Do something…
     }
-
   };
   auto form1 = form {};
   form1.controls().push_back(button1);
