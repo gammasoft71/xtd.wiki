@@ -58,6 +58,13 @@ private:
 };
 
 auto main()->int {
+  auto button1 = button {};
+  button1.location({10, 10});
+  button1.click += [] {
+  };
+  auto form1 = form {};
+  form1.controls().push_back(button1);
+  application::run(form1);
 
 }
 ```
