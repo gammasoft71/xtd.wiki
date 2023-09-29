@@ -2,7 +2,7 @@
 
 Contains wiki for development of xtd.
 
-* [What is the development status ?](What-is-development-status-%3F)
+* [What is the development status ?](What-is-the-development-status-%3F)
 
 # See
 
