@@ -11,6 +11,7 @@ The form border style can be fixed and the control buttons can be displayed or n
 #include <xtd/forms/button>
 #include <xtd/forms/form>
 #include <xtd/forms/label>
+#include <xtd/forms/system_texts>
 #include <xtd/forms/text_box>
 
 using namespace xtd;
@@ -33,12 +34,12 @@ public:
     
     button_cancel.dialog_result(forms::dialog_result::cancel);
     button_cancel.location({10, 50});
-    button_cancel.text("Cancel");
+    button_cancel.text(system_texts::cancel());
     button_cancel.width(85);
     
     button_ok.dialog_result(forms::dialog_result::ok);
     button_ok.location({105, 50});
-    button_ok.text("OK");
+    button_ok.text(system_texts::ok());
     button_ok.width(85);
     
     active_control(input);
