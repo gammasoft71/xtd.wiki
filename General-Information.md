@@ -2,7 +2,7 @@
 
 Contains wiki for general information.
 
-* [What is xtd anyway ?]()
+* [What is xtd anyway ?](What-is-xtd-anyway-%3F)
 * [How to install xtd ?]()
 * [What is the xtd's license ?]()
 
