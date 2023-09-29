@@ -11,6 +11,7 @@
 ### Form and dialog
 
 * [How to create a form ?](wiki_how_to_create_a_form)
+* [How to create a dialog ?](wiki_how_to_create_a_dialog)
 
 ### Graphics and paint
 
