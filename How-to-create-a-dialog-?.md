@@ -86,3 +86,8 @@ auto main()->int {
   application::run(form1 {});
 }
 ```
+ 
+# See
+
+* [xtd.forms](xtd.forms-wiki)
+* [Wiki](Home)
