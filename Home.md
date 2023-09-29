@@ -12,6 +12,7 @@
 
 * [How to create a form ?](wiki_how_to_create_a_form)
 * [How to create a dialog ?](wiki_how_to_create_a_dialog)
+* [What is the difference between dialog and box ?](what_is_the_difference_between_dialog_and_box)
 
 ### Graphics and paint
 
