@@ -2,5 +2,5 @@
 
 Contains wiki for [xtd](https://gammasoft71.github.io/xtd/reference_guides/latest/index.html) framework.
 
-* [General](General) contains wiki for general informations.
+* [General](General-Information) contains wiki for general information.
 * [xtd.forms](xtd.forms-wiki) contains wiki for [xtd.forms](https://gammasoft71.github.io/xtd/reference_guides/latest/group__xtd__forms.html) (GUI).
