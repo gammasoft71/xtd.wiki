@@ -4,11 +4,11 @@ The [application](https://gammasoft71.github.io/xtd/reference_guides/latest/clas
 
 The message loop is started too when one of the run member methods is called, and stopped when the method is exited.
 
-## Remarks
+# Remarks
 
 To exit the message loop, you must either call the application's [exit](https://gammasoft71.github.io/xtd/reference_guides/latest/classxtd_1_1forms_1_1application.html#a1f7d29b0aeda0c96f5acc4e38ad5902a) or [exit_thread](https://gammasoft71.github.io/xtd/reference_guides/latest/classxtd_1_1forms_1_1application.html#a7cd6fe69c23173cb2dabae8f6c7a1690) method, or [close](https://gammasoft71.github.io/xtd/reference_guides/latest/classxtd_1_1forms_1_1form.html#aa15c46b6ffb3f8df16dab0d6edf796bf) the main [form](https://gammasoft71.github.io/xtd/reference_guides/latest/classxtd_1_1forms_1_1form.html).
 
-## Crete an application without form
+# Create an application without form
 
 Call the [run](https://gammasoft71.github.io/xtd/reference_guides/latest/classxtd_1_1forms_1_1application.html#a4ee49410f3156fd66b61c2567a59388e) method without argument.
 
@@ -22,7 +22,7 @@ auto main()->int {
 }
 ```
 
-## Crete an application without main form
+# Create an application without main form
 
 Create a [form](https://gammasoft71.github.io/xtd/reference_guides/latest/classxtd_1_1forms_1_1form.html), show it and call the [run](https://gammasoft71.github.io/xtd/reference_guides/latest/classxtd_1_1forms_1_1application.html#a4ee49410f3156fd66b61c2567a59388e) method without argument.
 
@@ -55,7 +55,7 @@ auto main()->int {
 }
 ```
 
-## Create application with application_context and a main form
+# Create application with application_context and a main form
 
 Create a [form](https://gammasoft71.github.io/xtd/reference_guides/latest/classxtd_1_1forms_1_1form.html) and an [application_context](https://gammasoft71.github.io/xtd/reference_guides/latest/classxtd_1_1forms_1_1application__context.html). Use the [application_context](https://gammasoft71.github.io/xtd/reference_guides/latest/classxtd_1_1forms_1_1application__context.html) as parameter of the application [run](https://gammasoft71.github.io/xtd/reference_guides/latest/classxtd_1_1forms_1_1application.html#ab79aa8eba69cde497bae6657cb11eab8) method.
 
