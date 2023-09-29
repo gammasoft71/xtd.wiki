@@ -10,7 +10,7 @@
 
 ### Form and dialog
 
-* [How to create a form ?](wiki_how_to_create_a_form)
+* [How to create a form ?](How-to-create-a-form-%3F)
 * [How to create a dialog ?](wiki_how_to_create_a_dialog)
 * [What is the difference between dialog and box ?](What-is-the-difference-between-dialog-and-box-%3F)
 
