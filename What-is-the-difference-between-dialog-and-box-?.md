@@ -2,8 +2,8 @@
 
 All standard dialog boxes are defined with two classes: dialog and box.
 
-For example, for the message dialog we have: message_dialog and message_box.
-And for about dialog we have: about_dialog and about_box. 
+For example, for the message dialog we have: [message_dialog](https://gammasoft71.github.io/xtd/reference_guides/latest/classxtd_1_1forms_1_1message__dialog.html) and [message_box](https://gammasoft71.github.io/xtd/reference_guides/latest/classxtd_1_1forms_1_1message__box.html).
+And for about dialog we have: [about_dialog](https://gammasoft71.github.io/xtd/reference_guides/latest/classxtd_1_1forms_1_1about__dialog.html) and [about_box](https://gammasoft71.github.io/xtd/reference_guides/latest/classxtd_1_1forms_1_1about__box.html).
 And so on.
 
 Dialog classes contain properties and methods. You must instantiate it, define its properties, then display it and retrieve the result if necessary.
