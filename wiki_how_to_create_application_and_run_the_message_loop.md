@@ -80,4 +80,4 @@ auto main()->int {
 
 # See
 
-* [xtd wiki](Home)
+* [Wiki](Home)
