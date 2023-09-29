@@ -60,4 +60,5 @@ This applies to all xtd framework [controls](https://gammasoft71.github.io/xtd/r
  
 # See
 
+* [xtd.forms](xtd.forms-wiki)
 * [Wiki](Home)
