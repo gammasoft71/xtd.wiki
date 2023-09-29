@@ -2,11 +2,9 @@
 
 # xtd wiki
 
-## xtd.core
+## General
 
-## xtd.drawing
-
-## xtd.forms
+## Winforms GUI
 
 ### Application and message loop
 
