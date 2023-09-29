@@ -61,6 +61,12 @@ auto main()->int {
   auto button1 = button {};
   button1.location({10, 10});
   button1.click += [] {
+    auto dialog = user_input_dialog {};
+    dialog.input_text(input_text.text());
+    if (dialog.show_dialog(*this) == forms::dialog_result::ok) {
+      // Do something…
+    }
+
   };
   auto form1 = form {};
   form1.controls().push_back(button1);
