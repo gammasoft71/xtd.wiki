@@ -4,7 +4,7 @@
 
 ## General
 
-## Winforms GUI
+## xtd.forms
 
 ### Application and message loop
 
