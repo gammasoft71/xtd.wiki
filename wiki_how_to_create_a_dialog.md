@@ -57,19 +57,33 @@ private:
   button button_ok;
 };
 
-auto main()->int {
-  auto button1 = button {};
-  button1.location({10, 10});
-  button1.click += [] {
-    auto dialog = user_input_dialog {};
-    dialog.input_text(input_text.text());
-    if (dialog.show_dialog(*this) == forms::dialog_result::ok) {
-      // Do something…
-    }
-  };
-  auto form1 = form {};
-  form1.controls().push_back(button1);
-  application::run(form1);
+class form1 : public form {
+public:
+  form1() {
+    controls().push_back_range({button_dialog, input_text});
+    size({800, 450});
+    text("User dialog exemple");
+    
+    input_text.auto_size(true);
+    input_text.location({10, 50});
+    input_text.text("User input text");
+    
+    button_dialog.location({10, 10});
+    button_dialog.text("Dialog...");
+    button_dialog.click += [&] {
+      dialog.input_text(input_text.text());
+      if (dialog.show_dialog(*this) == forms::dialog_result::ok)
+        input_text.text(dialog.input_text());
+    };
+  }
+  
+private:
+  user_input_dialog dialog;
+  button button_dialog;
+  label input_text;
+};
 
+auto main()->int {
+  application::run(form1 {});
 }
 ```
