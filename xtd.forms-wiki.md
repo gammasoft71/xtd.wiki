@@ -18,5 +18,4 @@ Contains wiki for [xtd.forms](https://gammasoft71.github.io/xtd/reference_guides
 
 # See
 
-* [xtd.forms](xtd.forms-wiki)
 * [Wiki](Home)
