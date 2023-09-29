@@ -141,4 +141,5 @@ If you simply wish to change the control's background color (usually achieved by
 
 # See
 
+* [xtd.forms](xtd.forms-wiki)
 * [Wiki](Home)
