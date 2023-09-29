@@ -6,7 +6,7 @@
 
 ### Application and message loop
 
-* [How to create application and run the message loop ?](wiki_how_to_create_application_and_run_the_message_loop)
+* [How to create application and run the message loop ?](How-to-create-application-and-run-the-message-loop-%3F)
 
 ### Form and dialog
 
