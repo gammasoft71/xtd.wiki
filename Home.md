@@ -2,8 +2,6 @@
 
 # Wiki
 
-## General
-
 ## xtd.forms
 
 ### Application and message loop
