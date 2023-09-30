@@ -7,6 +7,7 @@ Contains wiki for general information.
 * [What is the xtd's license ?](What-is-the-xtd's-license-%3F)
 * [What platforms does xtd support ?](What-platforms-does-xtd-support-%3F)
 * [Where can I find xtd examples ?](Where-can-I-find-xtd-examples-%3F)
+* [Where can I find xtd guide ?](Where-can-I-find-xtd-guide-%3F)
 * [Where can I find xtd reference guide ?](Where-can-I-find-xtd-reference-guide-%3F)
 * [Where can I find xtd support ?](Where-can-I-find-xtd-support-%3F)
 
