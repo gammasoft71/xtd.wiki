@@ -34,7 +34,7 @@ auto main()->int {
   console::write_line("(main thread {}) do something...", thread::current_thread().managed_thread_id());
   thread::sleep(100_ms);
 
-  // Wait for the thread to end.
+  // Wait for the thread to finish.
   some_thread.join();
 
   console::write_line("Stop : value = {}", value);
