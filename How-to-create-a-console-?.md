@@ -17,7 +17,10 @@ auto main()->int {
   console::write("Good day, ");
   console::write(name);
   console::write_line("!");
-}```
+}
+```
+
+See [Guides](https://gammasoft71.github.io/xtd/docs/documentation/Guides) and [Reference Guide](https://gammasoft71.github.io/xtd/reference_guides/latest/index.html) for more informations.
 
 # See
 
