@@ -6,6 +6,10 @@ Contains wiki for [xtd.core](https://gammasoft71.github.io/xtd/reference_guides/
 
 * [How to create a console ?](How-to-create-a-console-%3F)
 
+# Core
+
+* [How to create a thread ?](How-to-create-a-thread-%3F)
+
 # See
 
 * [Wiki](Home)
