@@ -8,7 +8,29 @@ The usual first method is to create an instance of the [xtd::threading::thread](
 You can [start](https://gammasoft71.github.io/xtd/reference_guides/latest/classxtd_1_1threading_1_1thread.html#a573cca51d21d56dcf79eaace281b74b0), [join](https://gammasoft71.github.io/xtd/reference_guides/latest/classxtd_1_1threading_1_1thread.html#a65fc3f1079b67eb775925c7f1cb69a56), [detach](https://gammasoft71.github.io/xtd/reference_guides/latest/classxtd_1_1threading_1_1thread.html#a5251f21f947f99a446a8bf6fbdd4cf95), control the [priority](https://gammasoft71.github.io/xtd/reference_guides/latest/classxtd_1_1threading_1_1thread.html#a93f0434156fb0f1d24763a645b9af70c), get and set properties and manage the created thread.
 
 ```c++
+#include <xtd/threading/thread>
+#include <xtd/console>
 
+using namespace xtd;
+using namespace xtd::threading;
+
+auto main()->int {
+  console::write_line("Start");
+  auto some_thread = thread {[] {
+    // Do some work in the thread...
+    console::write_line("(thread {}) do something...", thread::current_thread().managed_thread_id());
+    thread::sleep(300_ms);
+  }};
+  
+  some_thread.start();
+  // Do some work in the main thread...
+  console::write_line("(main thread {}) do something...", thread::current_thread().managed_thread_id());
+  thread::sleep(100_ms);
+
+  // Wait for the thread to end.
+  some_thread.join();
+  console::write_line("End");
+}
 ```
 
 # Using the begin_invoke and end_invoke methods of the delegate class
