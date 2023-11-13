@@ -82,7 +82,42 @@ auto main()->int {
 # Using the methods of the thread pool class
 
 ```c++
+#include <xtd/threading/thread_pool>
+#include <xtd/threading/manual_reset_event>
+#include <xtd/console>
 
+using namespace xtd;
+using namespace xtd::threading;
+
+auto main()->int {
+  auto value = 0;
+  console::write_line("Start : value = {}", value);
+  auto event = manual_reset_event {};
+  
+  thread_pool::queue_user_work_item([&] {
+    // Do some work in the thread...
+    console::write_line("(thread {}) Incrementing value...", thread::current_thread().managed_thread_id());
+    for (auto index = 0; index < 300; ++index) {
+      ++value;
+      thread::sleep(1_ms);
+    }
+    
+    // Signal the end of task.
+    event.set();
+  });
+  
+  // Do some work in the main thread...
+  console::write_line("(main thread {}) do something...", thread::current_thread().managed_thread_id());
+  thread::sleep(100_ms);
+
+  // Wait for the thread_pool ask to end.
+  event.wait_one();
+
+  console::write_line("Stop : value = {}", value);
+  
+  // Wait for all thread_pool threads to finish.
+  thread_pool::join_all();
+}
 ```
 
 # Remarks
