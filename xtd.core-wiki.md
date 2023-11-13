@@ -2,4 +2,11 @@
 
 Contains wiki for [xtd.core](https://gammasoft71.github.io/xtd/reference_guides/latest/group__xtd__core.html) (CLI).
 
+# Console
+
+* [How to create a console ?](How-to-create-a-console-%3F)
+
+# See
+
+* [Wiki](Home)
 
