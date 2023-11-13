@@ -71,7 +71,7 @@ auto main()->int {
   console::write_line("(main thread {}) do something...", xtd::threading::thread::current_thread().managed_thread_id());
   xtd::threading::thread::sleep(100_ms);
 
-  // Wait for the delegate to end.
+  // Wait for the delegate to finish.
   some_delegate.end_invoke(async_result);
 
   console::write_line("Stop : value = {}", value);
@@ -110,7 +110,7 @@ auto main()->int {
   console::write_line("(main thread {}) do something...", thread::current_thread().managed_thread_id());
   thread::sleep(100_ms);
 
-  // Wait for the thread_pool ask to end.
+  // Wait for thread_pool task to finish.
   event.wait_one();
 
   console::write_line("Stop : value = {}", value);
