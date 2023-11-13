@@ -43,6 +43,9 @@ auto main()->int {
 
 # Using the begin_invoke and end_invoke methods of the delegate class
 
+The [delegate](https://gammasoft71.github.io/xtd/reference_guides/latest/classxtd_1_1delegate_3_01result__t_07arguments__t_8_8_8_08_4.html) class contains [begin_invoke](https://gammasoft71.github.io/xtd/reference_guides/latest/classxtd_1_1delegate_3_01result__t_07arguments__t_8_8_8_08_4.html#a34a138490117bd2e0be35f2dd6d2dd68) and [end_invoke](https://gammasoft71.github.io/xtd/reference_guides/latest/classxtd_1_1delegate_3_01result__t_07arguments__t_8_8_8_08_4.html#a3a3567395acb85e56450ad762573babd) methods that allow you to easily execute a delegate in asynchronous mode.
+These methods use the [thread_pool](https://gammasoft71.github.io/xtd/reference_guides/latest/classxtd_1_1threading_1_1thread__pool.html) class to distribute asynchronous tasks over a pool of threads managed for you.
+
 ```c++
 #include <xtd/console>
 
