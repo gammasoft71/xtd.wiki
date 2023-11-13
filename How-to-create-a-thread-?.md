@@ -81,6 +81,8 @@ auto main()->int {
 
 # Using the methods of the thread pool class
 
+The [queue_user_work_item](https://gammasoft71.github.io/xtd/reference_guides/latest/classxtd_1_1threading_1_1thread__pool.html#a6e1d511cd1dbe0a07b98128042118f3c) method of the [thread_pool](https://gammasoft71.github.io/xtd/reference_guides/latest/classxtd_1_1threading_1_1thread__pool.html) class is used to distribute asynchronous tasks to a thread pool managed on your behalf.
+
 ```c++
 #include <xtd/threading/thread_pool>
 #include <xtd/threading/manual_reset_event>
