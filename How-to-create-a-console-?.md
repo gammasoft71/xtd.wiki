@@ -20,6 +20,8 @@ auto main()->int {
 }
 ```
 
+The [xtd::console](https://gammasoft71.github.io/xtd/reference_guides/latest/classxtd_1_1console.html) class contains numerous properties and methods to help you control the terminal, cursor, colors and standard input, output and error streams.
+
 See [Guides](https://gammasoft71.github.io/xtd/docs/documentation/Guides) and [Reference Guide](https://gammasoft71.github.io/xtd/reference_guides/latest/index.html) for more informations.
 
 # See
