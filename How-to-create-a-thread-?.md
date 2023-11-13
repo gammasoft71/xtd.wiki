@@ -73,7 +73,7 @@ auto main()->int {
 
   console::write_line("Stop : value = {}", value);
   
-  // Wait for all backgound and thread_pool threads to finish.
+  // Wait for all running and thread_pool threads to finish.
   xtd::threading::thread::join_all();
 }
 ```
