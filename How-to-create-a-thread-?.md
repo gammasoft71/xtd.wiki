@@ -44,7 +44,38 @@ auto main()->int {
 # Using the begin_invoke and end_invoke methods of the delegate class
 
 ```c++
+#include <xtd/console>
 
+using namespace xtd;
+
+auto main()->int {
+  auto value = 0;
+  console::write_line("Start : value = {}", value);
+  
+  auto some_delegate = delegate<void()> {[&] {
+    // Do some work in the thread...
+    console::write_line("(thread {}) Incrementing value...", xtd::threading::thread::current_thread().managed_thread_id());
+    for (auto index = 0; index < 300; ++index) {
+      ++value;
+      xtd::threading::thread::sleep(1_ms);
+    }
+  }};
+  
+  // Running some_thread.
+  auto async_result = some_delegate.begin_invoke();
+  
+  // Do some work in the main thread...
+  console::write_line("(main thread {}) do something...", xtd::threading::thread::current_thread().managed_thread_id());
+  xtd::threading::thread::sleep(100_ms);
+
+  // Wait for the delegate to end.
+  some_delegate.end_invoke(async_result);
+
+  console::write_line("Stop : value = {}", value);
+  
+  // Wait for all backgound and thread_pool threads to finish.
+  xtd::threading::thread::join_all();
+}
 ```
 
 
