@@ -15,21 +15,29 @@ using namespace xtd;
 using namespace xtd::threading;
 
 auto main()->int {
-  console::write_line("Start");
-  auto some_thread = thread {[] {
+  auto value = 0;
+  console::write_line("Start : value = {}", value);
+  
+  auto some_thread = thread {[&] {
     // Do some work in the thread...
-    console::write_line("(thread {}) do something...", thread::current_thread().managed_thread_id());
-    thread::sleep(300_ms);
+    console::write_line("(thread {}) Incrementing value...", thread::current_thread().managed_thread_id());
+    for (auto index = 0; index < 300; ++index) {
+      ++value;
+      thread::sleep(1_ms);
+    }
   }};
   
+  // Running some_thread.
   some_thread.start();
+  
   // Do some work in the main thread...
   console::write_line("(main thread {}) do something...", thread::current_thread().managed_thread_id());
   thread::sleep(100_ms);
 
   // Wait for the thread to end.
   some_thread.join();
-  console::write_line("End");
+
+  console::write_line("Stop : value = {}", value);
 }
 ```
 
