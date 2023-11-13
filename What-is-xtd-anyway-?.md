@@ -5,6 +5,7 @@ xtd is an open source developer platform, created by [Gammasoft](https://gammaso
 ![xtd_bento](
 ![](https://github.com/gammasoft71/xtd/blob/master/docs/pictures/xtd_bento_dark.png)
 )
+
 See [features](https://gammasoft71.github.io/xtd/docs/documentation/features) for more informations.
 
 See the [What is xtd on the website](https://gammasoft71.github.io/xtd/docs/documentation/Guides/Overview/what_is_xtd) for more information.
