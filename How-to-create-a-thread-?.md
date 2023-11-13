@@ -75,9 +75,6 @@ auto main()->int {
   some_delegate.end_invoke(async_result);
 
   console::write_line("Stop : value = {}", value);
-  
-  // Wait for all running and thread_pool threads to finish.
-  xtd::threading::thread::join_all();
 }
 ```
 
@@ -117,9 +114,6 @@ auto main()->int {
   event.wait_one();
 
   console::write_line("Stop : value = {}", value);
-  
-  // Wait for all thread_pool threads to finish.
-  thread_pool::join_all();
 }
 ```
 
