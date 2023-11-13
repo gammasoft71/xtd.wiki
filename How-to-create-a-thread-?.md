@@ -4,8 +4,8 @@ There are many method to create a simple thread with xtd.
 
 # Using thread class instantiation
 
-The usual first method is to create an instance of the [xtd::threading::thread]() class and associate a [delegate]() with it to run in the thread.
-You can [start](), [join](), [detach](), control the [thread priority](), get and set properties and manage the created thread.
+The usual first method is to create an instance of the [xtd::threading::thread](https://gammasoft71.github.io/xtd/reference_guides/latest/classxtd_1_1threading_1_1thread.html) class and associate a [delegate](https://gammasoft71.github.io/xtd/reference_guides/latest/classxtd_1_1delegate_3_01result__t_07arguments__t_8_8_8_08_4.html) with it to run in the thread.
+You can [start](https://gammasoft71.github.io/xtd/reference_guides/latest/classxtd_1_1threading_1_1thread.html#a573cca51d21d56dcf79eaace281b74b0), [join](https://gammasoft71.github.io/xtd/reference_guides/latest/classxtd_1_1threading_1_1thread.html#a65fc3f1079b67eb775925c7f1cb69a56), [detach](https://gammasoft71.github.io/xtd/reference_guides/latest/classxtd_1_1threading_1_1thread.html#a5251f21f947f99a446a8bf6fbdd4cf95), control the [priority](https://gammasoft71.github.io/xtd/reference_guides/latest/classxtd_1_1threading_1_1thread.html#a93f0434156fb0f1d24763a645b9af70c), get and set properties and manage the created thread.
 
 ```c++
 
