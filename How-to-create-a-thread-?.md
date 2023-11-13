@@ -2,7 +2,7 @@
 
 There are many method to create a simple thread with xtd.
 
-# xtd::threading::thread
+# Using thread class instantiation
 
 The usual first method is to create an instance of the [xtd::threading::thread]() class and associate a [delegate]() with it to run in the thread.
 You can [start](), [join](), [detach](), control the [thread priority](), get and set properties and manage the created thread.
@@ -11,14 +11,14 @@ You can [start](), [join](), [detach](), control the [thread priority](), get an
 
 ```
 
-# use delegate begin_invoke and end_invoke methods
+# Using the begin_invoke and end_invoke methods of the delegate class
 
 ```c++
 
 ```
 
 
-# Using thread pool
+# Using the methods of the thread pool class
 
 ```c++
 
