@@ -45,12 +45,11 @@ auto main()->int {
   console::write_line("start at {}", stopwatch1.elapsed());
 
   auto timer1 = timer(100_ms);
-
   timer1.elapsed += [&] {
     console::write_line("do something at {}", stopwatch1.elapsed());
   };
-  
   timer1.enabled(true);
+  
   thread::sleep(1000_ms);
   timer1.enabled(false);
 
