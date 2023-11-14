@@ -136,6 +136,7 @@ auto main()->int {
   auto end_work_event = manual_reset_event {};
   
   thread_pool::register_wait_for_single_object(end_work_event, [&] {
+    if (value == 0) console::write_line("(thread {}) Incrementing value...", thread::current_thread().managed_thread_id());
     if (value < 300) ++ value; // Do some work in the thread...
     else end_work_event.set(); // Signal the end of task.
   }, std::any {}, 1, false);
