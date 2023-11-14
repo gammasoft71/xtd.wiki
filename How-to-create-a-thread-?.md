@@ -152,6 +152,47 @@ auto main()->int {
 }
 ```
 
+# Using background_worker component
+
+```c++
+#include <xtd/forms/application>
+#include <xtd/forms/background_worker>
+#include <xtd/forms/debug_form>
+
+using namespace xtd;
+using namespace xtd::diagnostics;
+using namespace xtd::forms;
+
+auto main()->int {
+  auto debug_form1 = debug_form {};
+
+  auto value = 0;
+  debug::write_line("start : value = {}", value);
+  
+  auto backgound_worker1 = background_worker {};
+  backgound_worker1.worker_supports_cancellation(true);
+  backgound_worker1.do_work += [&] {
+    for (auto index = 0; index < 300; ++index) {
+      ++value;
+      backgound_worker1.report_progress(value / 3);
+      threading::thread::sleep(1_ms);
+    }
+  };
+  backgound_worker1.run_worker_async();
+
+  auto form1 = form {};
+  form1.form_closed += [&] {
+    backgound_worker1.cancel_async();
+  };
+
+  backgound_worker1.run_worker_completed += [&] {
+    debug::write_line("stop : value = {}", value);
+  };
+  
+  application::run(form1);
+}
+```
+
 # Remarks
 
 You can of course use [std::thread](https://en.cppreference.com/w/cpp/thread/thread) or any other third-party thread library.
