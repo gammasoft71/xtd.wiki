@@ -78,8 +78,7 @@ auto main()->int {
 }
 ```
 
-
-# Using the methods of the thread pool class
+# Using the queue_user_work_item methods of the thread pool class
 
 The [queue_user_work_item](https://gammasoft71.github.io/xtd/reference_guides/latest/classxtd_1_1threading_1_1thread__pool.html#a6e1d511cd1dbe0a07b98128042118f3c) method of the [thread_pool](https://gammasoft71.github.io/xtd/reference_guides/latest/classxtd_1_1threading_1_1thread__pool.html) class is used to distribute asynchronous tasks to a thread pool managed on your behalf.
 
@@ -115,6 +114,39 @@ auto main()->int {
   // Wait for thread_pool task to finish.
   event.wait_one();
 
+  console::write_line("Stop : value = {}", value);
+}
+```
+
+# Using the register_wait_for_single_object methods of the thread pool class
+
+The [register_wait_for_single_object](https://gammasoft71.github.io/xtd/reference_guides/latest/classxtd_1_1threading_1_1thread__pool.html#a21cce31828de40647b89320b2ace3a5e) method of the [thread_pool](https://gammasoft71.github.io/xtd/reference_guides/latest/classxtd_1_1threading_1_1thread__pool.html) class is used to distribute asynchronous tasks to a thread pool managed on your behalf.
+
+```c++
+#include <xtd/threading/thread_pool>
+#include <xtd/threading/manual_reset_event>
+#include <xtd/console>
+
+using namespace xtd;
+using namespace xtd::threading;
+
+auto main()->int {
+  auto value = 0;
+  console::write_line("Start : value = {}", value);
+  auto end_work_event = manual_reset_event {};
+  
+  thread_pool::register_wait_for_single_object(end_work_event, [&] {
+    if (value < 300) ++ value; // Do some work in the thread...
+    else end_work_event.set(); // Signal the end of task.
+  }, std::any {}, 1, false);
+  
+  // Do some work in the main thread...
+  console::write_line("(main thread {}) do something...", thread::current_thread().managed_thread_id());
+  thread::sleep(100_ms);
+  
+  // Wait for thread_pool task to finish.
+  end_work_event.wait_one();
+  
   console::write_line("Stop : value = {}", value);
 }
 ```
