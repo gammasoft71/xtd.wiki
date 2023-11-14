@@ -78,7 +78,7 @@ auto main()->int {
 }
 ```
 
-# Using the queue_user_work_item methods of the thread pool class
+# Using the queue_user_work_item methods of the thread_pool class
 
 The [queue_user_work_item](https://gammasoft71.github.io/xtd/reference_guides/latest/classxtd_1_1threading_1_1thread__pool.html#a6e1d511cd1dbe0a07b98128042118f3c) method of the [thread_pool](https://gammasoft71.github.io/xtd/reference_guides/latest/classxtd_1_1threading_1_1thread__pool.html) class is used to distribute asynchronous tasks to a thread pool managed on your behalf.
 
@@ -118,7 +118,7 @@ auto main()->int {
 }
 ```
 
-# Using the register_wait_for_single_object methods of the thread pool class
+# Using the register_wait_for_single_object methods of the thread_pool class
 
 The [register_wait_for_single_object](https://gammasoft71.github.io/xtd/reference_guides/latest/classxtd_1_1threading_1_1thread__pool.html#a21cce31828de40647b89320b2ace3a5e) method of the [thread_pool](https://gammasoft71.github.io/xtd/reference_guides/latest/classxtd_1_1threading_1_1thread__pool.html) class is used to distribute asynchronous tasks to a thread pool managed on your behalf.
 
