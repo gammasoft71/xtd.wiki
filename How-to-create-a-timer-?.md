@@ -5,12 +5,6 @@ There are many method to create a timer with xtd.
 # Using xtd::threading::timer class instantiation
 
 ```c++
-
-```
-
-# Using xtd::timers::timer class instantiation
-
-```c++
 #include <xtd/diagnostics/stopwatch>
 #include <xtd/threading/timer>
 #include <xtd/console>
@@ -34,7 +28,7 @@ auto main()->int {
 }
 ```
 
-# Using xtd::forms::timer class instantiation
+# Using xtd::timers::timer class instantiation
 
 ```c++
 #include <xtd/diagnostics/stopwatch>
@@ -62,6 +56,11 @@ auto main()->int {
 
   console::write_line("stop at {}", stopwatch1.elapsed());
 }
+```
+
+# Using xtd::forms::timer class instantiation
+
+```c++
 ```
 
 # Remarks
