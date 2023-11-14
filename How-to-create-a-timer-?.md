@@ -60,6 +60,29 @@ auto main()->int {
 # Using xtd::forms::timer class instantiation
 
 ```c++
+#include <xtd/diagnostics/stopwatch>
+#include <xtd/forms/application>
+#include <xtd/forms/debug_form>
+
+using namespace xtd;
+using namespace xtd::diagnostics;
+using namespace xtd::forms;
+
+auto main()->int {
+  auto stop_watch1 = stopwatch::start_new();
+  auto debug_form1 = debug_form {};
+  auto form1 = form {};
+
+  auto timer1 = timer {};
+  timer1.interval(100_ms);
+  timer1.tick += [&] {
+    debug::write_line("do something at {}", stop_watch1.elapsed());
+    if (stop_watch1.elapsed().total_milliseconds() > 1000.0) timer1.enabled(false);
+  };
+  timer1.enabled(true);
+
+  application::run(form1);
+}
 ```
 
 # Remarks
