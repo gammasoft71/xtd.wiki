@@ -4,9 +4,65 @@ There are many method to create a timer with xtd.
 
 # Using xtd::threading::timer class instantiation
 
+```c++
+
+```
+
 # Using xtd::timers::timer class instantiation
 
+```c++
+#include <xtd/diagnostics/stopwatch>
+#include <xtd/threading/timer>
+#include <xtd/console>
+
+using namespace xtd;
+using namespace xtd::diagnostics;
+using namespace xtd::threading;
+
+auto main()->int {
+  auto stopwatch1 = stopwatch::start_new();
+  console::write_line("start at {}", stopwatch1.elapsed());
+
+  auto timer1 = timer([&] {
+    console::write_line("do something at {}", stopwatch1.elapsed());
+  }, 200_ms, 100_ms);
+  
+  thread::sleep(1000_ms);
+  timer1.close();
+  
+  console::write_line("stop at {}", stopwatch1.elapsed());
+}
+```
+
 # Using xtd::forms::timer class instantiation
+
+```c++
+#include <xtd/diagnostics/stopwatch>
+#include <xtd/timers/timer>
+#include <xtd/console>
+
+using namespace xtd;
+using namespace xtd::diagnostics;
+using namespace xtd::threading;
+using namespace xtd::timers;
+
+auto main()->int {
+  auto stopwatch1 = stopwatch::start_new();
+  console::write_line("start at {}", stopwatch1.elapsed());
+
+  auto timer1 = timer(100_ms);
+
+  timer1.elapsed += [&] {
+    console::write_line("do something at {}", stopwatch1.elapsed());
+  };
+  
+  timer1.enabled(true);
+  thread::sleep(1000_ms);
+  timer1.enabled(false);
+
+  console::write_line("stop at {}", stopwatch1.elapsed());
+}
+```
 
 # Remarks
 
