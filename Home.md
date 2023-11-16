@@ -4,5 +4,5 @@ Contains wiki for [xtd](https://gammasoft71.github.io/xtd/reference_guides/lates
 
 * [General](General-Information) contains wiki for general information.
 * [Development](Development) contains wiki for development of xtd.
-* [xtd.core](xtd.core-wiki) contains wiki for [xtd.core](https://gammasoft71.github.io/xtd/reference_guides/latest/group__xtd__core.html) and console (CLI).
-* [xtd.forms](xtd.forms-wiki) contains wiki for [xtd.forms](https://gammasoft71.github.io/xtd/reference_guides/latest/group__xtd__forms.html) (GUI).
+* [xtd.core](xtd.core-wiki) contains wiki for [xtd.core library](https://gammasoft71.github.io/xtd/reference_guides/latest/group__xtd__core.html) and console (CLI).
+* [xtd.forms](xtd.forms-wiki) contains wiki for [xtd.forms library](https://gammasoft71.github.io/xtd/reference_guides/latest/group__xtd__forms.html) (GUI).
