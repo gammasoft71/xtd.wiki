@@ -4,6 +4,8 @@ There are many method to create a timer with xtd.
 
 # Using xtd::threading::timer class instantiation
 
+[xtd::threading::timer](https://gammasoft71.github.io/xtd/reference_guides/latest/classxtd_1_1threading_1_1timer.html), which executes a single callback method on a thread pool thread at regular intervals. The callback method is defined when the timer is instantiated and cannot be changed. Like the [xtd::timers::timer](https://gammasoft71.github.io/xtd/reference_guides/latest/classxtd_1_1timers_1_1timer.html) class, this class is intended for use as a server-based or service component in a multithreaded environment; it has no user interface and is not visible at runtime.
+
 ```c++
 #include <xtd/diagnostics/stopwatch>
 #include <xtd/threading/timer>
@@ -29,6 +31,8 @@ auto main()->int {
 ```
 
 # Using xtd::timers::timer class instantiation
+
+[xtd::timers::timer](https://gammasoft71.github.io/xtd/reference_guides/latest/classxtd_1_1timers_1_1timer.html), which fires an event and executes the code in one or more event sinks at regular intervals. The class is intended for use as a server-based or service component in a multithreaded environment; it has no user interface and is not visible at runtime.
 
 ```c++
 #include <xtd/diagnostics/stopwatch>
@@ -58,6 +62,8 @@ auto main()->int {
 ```
 
 # Using xtd::forms::timer class instantiation
+
+[xtd::forms::timer](https://gammasoft71.github.io/xtd/reference_guides/latest/classxtd_1_1forms_1_1timer.html), a Windows Forms component that fires an event and executes the code in one or more event sinks at regular intervals. The component has no user interface and is designed for use in a single-threaded environment; it executes on the UI thread.
 
 ```c++
 #include <xtd/diagnostics/stopwatch>
