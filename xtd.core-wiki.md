@@ -2,12 +2,7 @@
 
 Contains wiki for [xtd.core](https://gammasoft71.github.io/xtd/reference_guides/latest/group__xtd__core.html) (CLI).
 
-# Console
-
 * [How to create a console ?](How-to-create-a-console-%3F)
-
-# Core
-
 * [How to create a thread ?](How-to-create-a-thread-%3F)
 * [How to create a timer ?](How-to-create-a-timer-%3F)
 
