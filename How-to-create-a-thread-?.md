@@ -154,7 +154,7 @@ auto main()->int {
 
 # Using background_worker component
 
-When you're in a GUI application, it's easiest to use the [background_worker](https://gammasoft71.github.io/xtd/reference_guides/latest/classxtd_1_1forms_1_1background__worker.html) component to create a thread. 
+In a GUI application, it's easiest to use the [background_worker](https://gammasoft71.github.io/xtd/reference_guides/latest/classxtd_1_1forms_1_1background__worker.html) component to create a thread. 
 Indeed, the [background_worker](https://gammasoft71.github.io/xtd/reference_guides/latest/classxtd_1_1forms_1_1background__worker.html) component is designed so that [progress_changed](https://gammasoft71.github.io/xtd/reference_guides/latest/classxtd_1_1forms_1_1background__worker.html#a01b056bb600ffc6552edff4830361bf4) and [run_worker_completed](https://gammasoft71.github.io/xtd/reference_guides/latest/classxtd_1_1forms_1_1background__worker.html#a08a598bc14af024ea2a9d16b18925f22) events are called automatically in the main thread.
 This means that the GUI can be updated directly in the events, without having to use the [invoke](https://gammasoft71.github.io/xtd/reference_guides/latest/classxtd_1_1forms_1_1control.html#ae0be25be7221a9405574f064e068d9ef) or [begin_invoke](https://gammasoft71.github.io/xtd/reference_guides/latest/classxtd_1_1forms_1_1control.html#ac29c89bd95b2ff955bcb6af6f9d1b77c) and [end_invoke](https://gammasoft71.github.io/xtd/reference_guides/latest/classxtd_1_1forms_1_1control.html#ab89377f2bb00740f397314bfee516e5b) methods.
 
