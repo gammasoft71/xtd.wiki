@@ -154,6 +154,10 @@ auto main()->int {
 
 # Using background_worker component
 
+When you're in a GUI application, it's easiest to use the [background_worker]() class to create a thread. 
+Indeed, the [background_worker]() class is designed so that [progress_changed]() and [run_worker_completed]() events are called automatically in the main thread.
+This means that the GUI can be updated directly in the events, without having to use the [invoke]() or [begin_invoke]() and [end_invoke]() methods.
+
 ```c++
 #include <xtd/forms/application>
 #include <xtd/forms/background_worker>
