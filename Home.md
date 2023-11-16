@@ -6,4 +6,4 @@ Contains wiki for [xtd](https://gammasoft71.github.io/xtd/reference_guides/lates
 * [Development](Development) contains wiki for development of xtd.
 * [xtd.core](xtd.core-wiki) contains wiki for [xtd.core library](https://gammasoft71.github.io/xtd/reference_guides/latest/group__xtd__core.html) and console (CLI applications).
 * [xtd.forms](xtd.forms-wiki) contains wiki for [xtd.forms library](https://gammasoft71.github.io/xtd/reference_guides/latest/group__xtd__forms.html) (GUI applications).
-* [xtd.tunit](xtd.tunit-wiki) contains wiki for [xtd.tunit library](https://gammasoft71.github.io/xtd/reference_guides/latest/group__xtd__tunit.html) (unit tests applications).
+* [xtd.tunit](xtd.tunit-wiki) contains wiki for [xtd.tunit library](https://gammasoft71.github.io/xtd/reference_guides/latest/group__xtd__tunit.html) (Unit Testing applications).
