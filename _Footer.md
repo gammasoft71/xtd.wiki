@@ -1,3 +1,3 @@
 ---
 
-© 2024 Gammasoft.
+© 2025 Gammasoft.
